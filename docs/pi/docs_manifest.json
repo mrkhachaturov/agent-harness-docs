@@ -75,20 +75,20 @@
     "keybindings.md": {
       "upstream_path": "packages/coding-agent/docs/keybindings.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/keybindings.md",
-      "hash": "9f5fd7d753593fbfff7ca8ab25ec7ca4a3267cab08d6f81959f0e8cdaf103770",
-      "last_updated": "2026-11-04T10:19:26.125102"
+      "hash": "36cdf6bd70b027cd3333fe8254c6ebfb35d81684c7ddfc7d5435ebc16aeb45d2",
+      "last_updated": "2026-12-02T00:54:58.527427"
     },
     "llama-cpp.md": {
       "upstream_path": "packages/coding-agent/docs/llama-cpp.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/llama-cpp.md",
-      "hash": "7253e93c4b6738ca6a9c2731dbcea6a36cdade3c2f79a430b9d73f65efbbe890",
-      "last_updated": "2026-11-25T16:40:04.952279"
+      "hash": "7b7ba737750819e6bc279ba06eca64d75e590009cef5c24d11dfd1ea8efabece",
+      "last_updated": "2026-12-02T00:54:58.527757"
     },
     "mcp.md": {
       "upstream_path": "packages/coding-agent/docs/mcp.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/mcp.md",
-      "hash": "529b656ecef4ae5b08b3086c867fab291b89b0f6c83c0632487caa18260ca40b",
-      "last_updated": "2026-11-29T01:49:56.857316"
+      "hash": "3b81eeec59f456b2d0bc0c26387a0525579a767e4b6e97fff47e5f8048a0a0e8",
+      "last_updated": "2026-12-02T00:54:58.528066"
     },
     "message-types.md": {
       "upstream_path": "packages/coding-agent/docs/message-types.md",
@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-01T05:24:15.083784",
-    "fetch_duration_seconds": 0.583689,
+    "last_fetch_completed": "2026-12-02T00:54:58.529169",
+    "fetch_duration_seconds": 1.413926,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-01T05:24:15.083795",
+  "last_updated": "2026-12-02T00:54:58.529176",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
