@@ -195,8 +195,8 @@
     "skills.md": {
       "upstream_path": "packages/coding-agent/docs/skills.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/skills.md",
-      "hash": "5b9805525b194474ef1fe5455a0917ef15ed7f710aa9bec2eee11879556469e5",
-      "last_updated": "2026-09-22T18:29:25.274042"
+      "hash": "33ec6c9d030d08e738d94a5273bf0f2f0bee3f6d7cfb776b356a14c0dd04d89f",
+      "last_updated": "2026-12-03T01:28:08.179887"
     },
     "slash-commands.md": {
       "upstream_path": "packages/coding-agent/docs/slash-commands.md",
@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-02T00:54:58.529169",
-    "fetch_duration_seconds": 1.413926,
+    "last_fetch_completed": "2026-12-03T01:28:08.180803",
+    "fetch_duration_seconds": 1.867373,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-02T00:54:58.529176",
+  "last_updated": "2026-12-03T01:28:08.180813",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
