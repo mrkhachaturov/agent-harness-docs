@@ -51,8 +51,8 @@
     "extensions.md": {
       "upstream_path": "packages/coding-agent/docs/extensions.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/extensions.md",
-      "hash": "5e8bbad9900b17b7a0279263bb240994efcad41d49096e4e0824a8708d51e26a",
-      "last_updated": "2026-11-25T16:40:04.951311"
+      "hash": "90811334a5fe465fdfaa489c494252673cccda9834e00ce3ce9a7f76050ec71f",
+      "last_updated": "2026-12-04T03:50:06.411172"
     },
     "how-pi-works.md": {
       "upstream_path": "packages/coding-agent/docs/how-pi-works.md",
@@ -105,8 +105,8 @@
     "models.md": {
       "upstream_path": "packages/coding-agent/docs/models.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/models.md",
-      "hash": "dcadfb363070b794293c9a5d71b553808321ab6a17d42aa8ed9a0ed67ffba374",
-      "last_updated": "2026-11-30T12:49:48.554828"
+      "hash": "bfe85955c9364268098034d3817e62fb932b0524f98b5cc04cf980818b092e27",
+      "last_updated": "2026-12-04T03:50:06.412030"
     },
     "nvidia-rtx-llama-cpp.md": {
       "upstream_path": "packages/coding-agent/docs/nvidia-rtx-llama-cpp.md",
@@ -171,8 +171,8 @@
     "session-format.md": {
       "upstream_path": "packages/coding-agent/docs/session-format.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/session-format.md",
-      "hash": "4f8fc42179b332bcf71fe4c85cc95d914853ff7486d68742954a45316b512a4a",
-      "last_updated": "2026-09-29T00:57:03.686255"
+      "hash": "c2e26cb0da0d72eab1f875ba19ac29d6c958314bc42302c0921d7c8afe4f8a0a",
+      "last_updated": "2026-12-04T03:50:06.412883"
     },
     "sessions.md": {
       "upstream_path": "packages/coding-agent/docs/sessions.md",
@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-03T01:28:08.180803",
-    "fetch_duration_seconds": 1.867373,
+    "last_fetch_completed": "2026-12-04T03:50:06.413717",
+    "fetch_duration_seconds": 1.8687,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-03T01:28:08.180813",
+  "last_updated": "2026-12-04T03:50:06.413727",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
