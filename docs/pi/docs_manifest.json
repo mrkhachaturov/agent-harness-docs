@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-05T23:44:37.923165",
-    "fetch_duration_seconds": 1.184848,
+    "last_fetch_completed": "2026-12-06T05:21:06.624974",
+    "fetch_duration_seconds": 2.095945,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-05T23:44:37.923193",
+  "last_updated": "2026-12-06T05:21:06.624986",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
