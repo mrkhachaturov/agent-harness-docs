@@ -39,8 +39,8 @@
     "custom-provider.md": {
       "upstream_path": "packages/coding-agent/docs/custom-provider.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/custom-provider.md",
-      "hash": "78e01e866af7969e2d8e70937988bc0fb7b4a2a43bc25aab665c3549e169971f",
-      "last_updated": "2026-10-22T23:50:47.631899"
+      "hash": "f3196999b6a6ab9c82ea48476bec486548e234590079423135736df373f5c018",
+      "last_updated": "2026-12-09T09:02:13.759133"
     },
     "environment-variables.md": {
       "upstream_path": "packages/coding-agent/docs/environment-variables.md",
@@ -81,8 +81,8 @@
     "llama-cpp.md": {
       "upstream_path": "packages/coding-agent/docs/llama-cpp.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/llama-cpp.md",
-      "hash": "7b7ba737750819e6bc279ba06eca64d75e590009cef5c24d11dfd1ea8efabece",
-      "last_updated": "2026-12-02T00:54:58.527757"
+      "hash": "882ba245a36ba6655c9955abb48c71ef15ad0e85eef5b00de2c906d8fc315d87",
+      "last_updated": "2026-12-09T09:02:13.760964"
     },
     "mcp.md": {
       "upstream_path": "packages/coding-agent/docs/mcp.md",
@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-08T21:05:19.483372",
-    "fetch_duration_seconds": 0.814034,
+    "last_fetch_completed": "2026-12-09T09:02:13.763507",
+    "fetch_duration_seconds": 0.841785,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-08T21:05:19.483380",
+  "last_updated": "2026-12-09T09:02:13.763516",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
