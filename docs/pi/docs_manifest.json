@@ -81,8 +81,8 @@
     "llama-cpp.md": {
       "upstream_path": "packages/coding-agent/docs/llama-cpp.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/llama-cpp.md",
-      "hash": "882ba245a36ba6655c9955abb48c71ef15ad0e85eef5b00de2c906d8fc315d87",
-      "last_updated": "2026-12-09T09:02:13.760964"
+      "hash": "4f963e7257cb324cd22728052e7c4f36d812e31d6b254b9c3119516f7ede053d",
+      "last_updated": "2026-12-11T08:49:47.849485"
     },
     "mcp.md": {
       "upstream_path": "packages/coding-agent/docs/mcp.md",
@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-10T17:36:32.228411",
-    "fetch_duration_seconds": 1.380149,
+    "last_fetch_completed": "2026-12-11T08:49:47.852326",
+    "fetch_duration_seconds": 0.76844,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-10T17:36:32.228421",
+  "last_updated": "2026-12-11T08:49:47.852336",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
