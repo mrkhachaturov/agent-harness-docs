@@ -51,8 +51,8 @@
     "extensions.md": {
       "upstream_path": "packages/coding-agent/docs/extensions.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/extensions.md",
-      "hash": "8ee9d399f56be92e53d249834e2d8f629f82f0a0291ac48d3513076d174aa9fa",
-      "last_updated": "2026-12-12T02:04:12.517395"
+      "hash": "c694054e4e23e7b0da80ac216553970f42bffbf29602366dce4dd9148918f7d7",
+      "last_updated": "2026-12-12T17:39:14.462129"
     },
     "how-pi-works.md": {
       "upstream_path": "packages/coding-agent/docs/how-pi-works.md",
@@ -183,8 +183,8 @@
     "settings.md": {
       "upstream_path": "packages/coding-agent/docs/settings.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/settings.md",
-      "hash": "53a5508bc3fdf29d042fdc05eb89470d86242d01f3fa3fe227be6a420688f721",
-      "last_updated": "2026-12-07T18:09:22.425650"
+      "hash": "4f207f2af61f6d905cf8e29d5e8b5225a54ff9fd40e9e839f2bef6491cd7d971",
+      "last_updated": "2026-12-12T17:39:14.465372"
     },
     "shell-aliases.md": {
       "upstream_path": "packages/coding-agent/docs/shell-aliases.md",
@@ -243,8 +243,8 @@
     "usage.md": {
       "upstream_path": "packages/coding-agent/docs/usage.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/usage.md",
-      "hash": "6dfe7446c81d601d5ebef5769523115229f802da364fe90fcdf96e322ae9fbcd",
-      "last_updated": "2026-10-13T20:31:07.051259"
+      "hash": "ed7f17c8743637985be5c12ef20d399a5978fa7837f7d4d6e0ad5aaecf320448",
+      "last_updated": "2026-12-12T17:39:14.466993"
     },
     "virtual-models.md": {
       "upstream_path": "packages/coding-agent/docs/virtual-models.md",
@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-12T02:04:12.521995",
-    "fetch_duration_seconds": 1.032105,
+    "last_fetch_completed": "2026-12-12T17:39:14.467354",
+    "fetch_duration_seconds": 1.809165,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-12T02:04:12.522003",
+  "last_updated": "2026-12-12T17:39:14.467368",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
