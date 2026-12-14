@@ -51,8 +51,8 @@
     "extensions.md": {
       "upstream_path": "packages/coding-agent/docs/extensions.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/extensions.md",
-      "hash": "c694054e4e23e7b0da80ac216553970f42bffbf29602366dce4dd9148918f7d7",
-      "last_updated": "2026-12-12T17:39:14.462129"
+      "hash": "38afe768fd9d36da5da2eef1e443c1f4764fb0861c5adcf12309dde11e4c3fb4",
+      "last_updated": "2026-12-14T00:26:32.844120"
     },
     "how-pi-works.md": {
       "upstream_path": "packages/coding-agent/docs/how-pi-works.md",
@@ -159,8 +159,8 @@
     "sdk.md": {
       "upstream_path": "packages/coding-agent/docs/sdk.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/sdk.md",
-      "hash": "30f78a074aee6ba2f60e534efcf1d1a7edd2a48b9e526662fd6aec82d13c5af1",
-      "last_updated": "2026-12-01T05:24:15.082543"
+      "hash": "0e769c26d20450e19e6f1f8eb24c86a6cf850dd72428e4684afb958b43e52471",
+      "last_updated": "2026-12-14T00:26:32.845988"
     },
     "security.md": {
       "upstream_path": "packages/coding-agent/docs/security.md",
@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-13T07:16:37.718476",
-    "fetch_duration_seconds": 1.190263,
+    "last_fetch_completed": "2026-12-14T00:26:32.847505",
+    "fetch_duration_seconds": 1.824136,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-13T07:16:37.718485",
+  "last_updated": "2026-12-14T00:26:32.847517",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
