@@ -466,8 +466,8 @@
     "code-review-local.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-local",
       "original_md_url": "https://code.claude.com/docs/en/code-review-local.md",
-      "hash": "dc522057fc217a7b8b4dc68bcce6c6575d28b979f1bfab851592e83207ca4ac8",
-      "last_updated": "2026-12-12T02:02:49.641847"
+      "hash": "291c0ee7f9de6f42141330dbfea61b38ad576857bea8a9958af35689457911d3",
+      "last_updated": "2026-12-14T18:19:35.424936"
     },
     "code-review-pull-requests.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-pull-requests",
@@ -1365,8 +1365,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-14T00:26:28.610314",
-    "fetch_duration_seconds": 125.831642,
+    "last_fetch_completed": "2026-12-14T18:20:59.442566",
+    "fetch_duration_seconds": 128.490705,
     "total_pages_discovered": 227,
     "pages_fetched_successfully": 228,
     "pages_failed": 0,
@@ -1376,7 +1376,7 @@
     "total_files": 227,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-14T00:26:28.610333",
+  "last_updated": "2026-12-14T18:20:59.442590",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/claude-code/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
