@@ -39,8 +39,8 @@
     "custom-provider.md": {
       "upstream_path": "packages/coding-agent/docs/custom-provider.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/custom-provider.md",
-      "hash": "321181b1a08bde19b7f741caa957a2f6b4ff9d3b579c838094bcfa386e912a47",
-      "last_updated": "2026-12-10T02:08:44.736969"
+      "hash": "d946cd85c5ae6bfeee981ef4f9342201a60bf6e2954f093cde286397ddae7abe",
+      "last_updated": "2026-12-16T08:20:02.013494"
     },
     "environment-variables.md": {
       "upstream_path": "packages/coding-agent/docs/environment-variables.md",
@@ -51,8 +51,8 @@
     "extensions.md": {
       "upstream_path": "packages/coding-agent/docs/extensions.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/extensions.md",
-      "hash": "38afe768fd9d36da5da2eef1e443c1f4764fb0861c5adcf12309dde11e4c3fb4",
-      "last_updated": "2026-12-14T00:26:32.844120"
+      "hash": "611331e6c7f5adb5844d9962d9ba25d5e0aad7dac3208954b661a085c189cda9",
+      "last_updated": "2026-12-16T08:20:02.015562"
     },
     "how-pi-works.md": {
       "upstream_path": "packages/coding-agent/docs/how-pi-works.md",
@@ -99,14 +99,14 @@
     "models-configuration.md": {
       "upstream_path": "packages/coding-agent/docs/models-configuration.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/models-configuration.md",
-      "hash": "cfc99eab9eb60002b1384443ec86cf48f48d1bda09f9811cfd35ca4f305c4cf0",
-      "last_updated": "2026-12-10T02:08:44.738588"
+      "hash": "75514dedcb04df23cb3a07165d975c91b42b04bef42320655cdfe9046fa0d68b",
+      "last_updated": "2026-12-16T08:20:02.017237"
     },
     "models.md": {
       "upstream_path": "packages/coding-agent/docs/models.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/models.md",
-      "hash": "bfe85955c9364268098034d3817e62fb932b0524f98b5cc04cf980818b092e27",
-      "last_updated": "2026-12-04T03:50:06.412030"
+      "hash": "84b8829bd58194001298fe349b4339ae7564c391c2a7a55ef788e85e3988daa1",
+      "last_updated": "2026-12-16T08:20:02.017631"
     },
     "nvidia-rtx-llama-cpp.md": {
       "upstream_path": "packages/coding-agent/docs/nvidia-rtx-llama-cpp.md",
@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-15T15:13:55.736658",
-    "fetch_duration_seconds": 0.778901,
+    "last_fetch_completed": "2026-12-16T08:20:02.021256",
+    "fetch_duration_seconds": 1.430779,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-15T15:13:55.736673",
+  "last_updated": "2026-12-16T08:20:02.021269",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
