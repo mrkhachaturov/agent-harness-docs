@@ -99,8 +99,8 @@
     "models-configuration.md": {
       "upstream_path": "packages/coding-agent/docs/models-configuration.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/models-configuration.md",
-      "hash": "75514dedcb04df23cb3a07165d975c91b42b04bef42320655cdfe9046fa0d68b",
-      "last_updated": "2026-12-16T08:20:02.017237"
+      "hash": "200bf848967829ed8a2e46ece5ba8b50b7f87968ecdf0eaf94ba0dea7fa67b35",
+      "last_updated": "2026-12-18T21:31:46.265925"
     },
     "models.md": {
       "upstream_path": "packages/coding-agent/docs/models.md",
@@ -207,8 +207,8 @@
     "subscriptions.md": {
       "upstream_path": "packages/coding-agent/docs/subscriptions.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/subscriptions.md",
-      "hash": "c21f08937cd4bad43fc40aeffd10366254a970f1f58ec978c037b9d525c83b7b",
-      "last_updated": "2026-12-10T02:08:44.739984"
+      "hash": "0fc1f50de9ba13a382ae4a71c0c475f13beeaf420f576f5c2d4bbc715cfc5e40",
+      "last_updated": "2026-12-18T21:31:46.267236"
     },
     "terminal-setup.md": {
       "upstream_path": "packages/coding-agent/docs/terminal-setup.md",
@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-18T17:17:01.915940",
-    "fetch_duration_seconds": 1.475687,
+    "last_fetch_completed": "2026-12-18T21:31:46.267959",
+    "fetch_duration_seconds": 1.901673,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-18T17:17:01.915950",
+  "last_updated": "2026-12-18T21:31:46.267969",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
