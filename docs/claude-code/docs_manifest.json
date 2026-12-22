@@ -315,8 +315,8 @@
     "changelog.md": {
       "original_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
       "original_raw_url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
-      "hash": "ccecd846754c6f90a3449cf231cb745e7b6c8ed2280eb33944744d3fba3554b0",
-      "last_updated": "2026-12-21T20:43:13.307245",
+      "hash": "b985c57dd200e1d726688b27c136815325270fc42bad9e5598a57e5bd0d74370",
+      "last_updated": "2026-12-22T09:47:20.529454",
       "source": "claude-code-repository"
     },
     "channels.md": {
@@ -1419,8 +1419,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-22T02:32:43.752650",
-    "fetch_duration_seconds": 131.279516,
+    "last_fetch_completed": "2026-12-22T09:47:20.529507",
+    "fetch_duration_seconds": 129.390071,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 237,
     "pages_failed": 0,
@@ -1430,7 +1430,7 @@
     "total_files": 236,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-22T02:32:43.752668",
+  "last_updated": "2026-12-22T09:47:20.529521",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/claude-code/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
