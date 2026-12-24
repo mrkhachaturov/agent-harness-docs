@@ -1419,8 +1419,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-23T18:34:07.852075",
-    "fetch_duration_seconds": 131.300471,
+    "last_fetch_completed": "2026-12-24T01:04:54.677087",
+    "fetch_duration_seconds": 126.380229,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 237,
     "pages_failed": 0,
@@ -1430,7 +1430,7 @@
     "total_files": 236,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-23T18:34:07.852092",
+  "last_updated": "2026-12-24T01:04:54.677106",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/claude-code/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
