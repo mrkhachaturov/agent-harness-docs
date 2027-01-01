@@ -129,8 +129,8 @@
     "providers.md": {
       "upstream_path": "packages/coding-agent/docs/providers.md",
       "upstream_url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/providers.md",
-      "hash": "30da58ca5f770bbbfce8b9444f6fa7c456d39f5a89d43a0da37cc8dc4ae12970",
-      "last_updated": "2026-12-21T10:00:28.878668"
+      "hash": "51ca43f7699414727d664190a3099bfbcdde0bec811553198170ce0ec301644c",
+      "last_updated": "2027-01-01T01:47:53.386829"
     },
     "quickstart.md": {
       "upstream_path": "packages/coding-agent/docs/quickstart.md",
@@ -260,8 +260,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-31T19:25:03.660756",
-    "fetch_duration_seconds": 1.978754,
+    "last_fetch_completed": "2027-01-01T01:47:53.388781",
+    "fetch_duration_seconds": 1.134549,
     "total_pages_discovered": 43,
     "pages_fetched_successfully": 43,
     "pages_failed": 0,
@@ -272,7 +272,7 @@
     "total_files": 43,
     "fetch_tool_version": "1.0"
   },
-  "last_updated": "2026-12-31T19:25:03.660765",
+  "last_updated": "2027-01-01T01:47:53.388792",
   "base_url": "https://raw.githubusercontent.com/mrkhachaturov/agent-harness-docs/main/docs/pi/",
   "github_repository": "mrkhachaturov/agent-harness-docs",
   "github_ref": "main",
